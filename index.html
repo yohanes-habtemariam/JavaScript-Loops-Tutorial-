@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🌀 JavaScript Loops Tutorial</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <div class="theme-toggle" id="themeToggle">
+      <i class="fas fa-moon"></i>
+    </div>
+
+    <div class="floating-emoji" style="top: 10%; left: 5%; animation-delay: 0s">
+      🌀
+    </div>
+    <div
+      class="floating-emoji"
+      style="top: 20%; right: 5%; animation-delay: 1s"
+    >
+      🔁
+    </div>
+    <div class="floating-emoji" style="top: 40%; left: 3%; animation-delay: 2s">
+      🔂
+    </div>
+    <div
+      class="floating-emoji"
+      style="top: 60%; right: 8%; animation-delay: 3s"
+    >
+      ➰
+    </div>
+    <div class="floating-emoji" style="top: 80%; left: 7%; animation-delay: 4s">
+      🔄
+    </div>
+    <div
+      class="floating-emoji"
+      style="top: 30%; right: 10%; animation-delay: 5s"
+    >
+      🗂️
+    </div>
+
+    <div class="container">
+      <header>
+        <h1>🌀 JavaScript Loops Tutorial</h1>
+        <p class="subtitle">
+          Master loops with beautiful animations and emojis! ✨
+        </p>
+      </header>
+
+      <div class="intro">
+        <p>
+          Loops are essential in programming to execute a block of code
+          repeatedly. In this tutorial, you'll learn all about JavaScript loops
+          with interactive examples and beautiful visuals! 🎨
+        </p>
+      </div>
+
+      <div class="loop-types">
+        <div class="loop-card">
+          <h2><i class="fas fa-redo-alt"></i> For Loop</h2>
+          <p>Use when you know exactly how many times you want to loop</p>
+          <div class="code-block">
+            <span style="color: #ff79c6">for</span> (<span
+              style="color: #8be9fd"
+              >let</span
+            >
+            i = <span style="color: #bd93f9">0</span>; i &lt;
+            <span style="color: #bd93f9">5</span>; i++) {<br />
+            &nbsp;&nbsp;<span style="color: #f1fa8c">console</span>.<span
+              style="color: #50fa7b"
+              >log</span
+            >(<span style="color: #f1fa8c">"Iteration: "</span> + i);<br />
+            }
+          </div>
+          <p>
+            <i class="fas fa-sync-alt"></i> Repeats code a specific number of
+            times
+          </p>
+        </div>
+
+        <div class="loop-card">
+          <h2><i class="fas fa-infinity"></i> While Loop</h2>
+          <p>Use when you don't know how many times you need to loop</p>
+          <div class="code-block">
+            <span style="color: #8be9fd">let</span> count =
+            <span style="color: #bd93f9">0</span>;<br />
+            <span style="color: #ff79c6">while</span> (count &lt;
+            <span style="color: #bd93f9">5</span>) {<br />
+            &nbsp;&nbsp;<span style="color: #f1fa8c">console</span>.<span
+              style="color: #50fa7b"
+              >log</span
+            >(<span style="color: #f1fa8c">"Count: "</span> + count);<br />
+            &nbsp;&nbsp;count++;<br />
+            }
+          </div>
+          <p><i class="far fa-clock"></i> Continues while condition is true</p>
+        </div>
+
+        <div class="loop-card">
+          <h2><i class="fas fa-history"></i> Do...While Loop</h2>
+          <p>Use when you want to run the code at least once</p>
+          <div class="code-block">
+            <span style="color: #8be9fd">let</span> num =
+            <span style="color: #bd93f9">0</span>;<br />
+            <span style="color: #ff79c6">do</span> {<br />
+            &nbsp;&nbsp;<span style="color: #f1fa8c">console</span>.<span
+              style="color: #50fa7b"
+              >log</span
+            >(<span style="color: #f1fa8c">"Number: "</span> + num);<br />
+            &nbsp;&nbsp;num++;<br />
+            } <span style="color: #ff79c6">while</span> (num &lt;
+            <span style="color: #bd93f9">5</span>);
+          </div>
+          <p>
+            <i class="fas fa-step-forward"></i> Runs once, then checks condition
+          </p>
+        </div>
+
+        <div class="loop-card">
+          <h2><i class="fas fa-list"></i> For...Of Loop</h2>
+          <p>Use to iterate over arrays and strings</p>
+          <div class="code-block">
+            <span style="color: #8be9fd">let</span> fruits = [<span
+              style="color: #f1fa8c"
+              >"🍎"</span
+            >, <span style="color: #f1fa8c">"🍌"</span>,
+            <span style="color: #f1fa8c">"🍒"</span>];<br />
+            <span style="color: #ff79c6">for</span> (<span
+              style="color: #8be9fd"
+              >let</span
+            >
+            fruit <span style="color: #ff79c6">of</span> fruits) {<br />
+            &nbsp;&nbsp;<span style="color: #f1fa8c">console</span>.<span
+              style="color: #50fa7b"
+              >log</span
+            >(fruit);<br />
+            }
+          </div>
+          <p>
+            <i class="fas fa-apple-alt"></i> Perfect for arrays and iterables!
+          </p>
+        </div>
+
+        <div class="loop-card">
+          <h2><i class="fas fa-object-group"></i> For...In Loop</h2>
+          <p>Use to iterate over object properties</p>
+          <div class="code-block">
+            <span style="color: #8be9fd">let</span> person = {<span
+              style="color: #f1fa8c"
+              >name</span
+            >: <span style="color: #f1fa8c">"Alice"</span>,
+            <span style="color: #f1fa8c">age</span>:
+            <span style="color: #bd93f9">25</span>};<br />
+            <span style="color: #ff79c6">for</span> (<span
+              style="color: #8be9fd"
+              >let</span
+            >
+            key <span style="color: #ff79c6">in</span> person) {<br />
+            &nbsp;&nbsp;<span style="color: #f1fa8c">console</span>.<span
+              style="color: #50fa7b"
+              >log</span
+            >(key + <span style="color: #f1fa8c">": "</span> + person[key]);<br />
+            }
+          </div>
+          <p>
+            <i class="fas fa-user"></i> Great for objects and their properties!
+          </p>
+        </div>
+
+        <div class="loop-card">
+          <h2><i class="fas fa-pause-circle"></i> Loop Control</h2>
+          <p>Use break and continue to control loops</p>
+          <div class="code-block">
+            <span style="color: #ff79c6">for</span> (<span
+              style="color: #8be9fd"
+              >let</span
+            >
+            i = <span style="color: #bd93f9">0</span>; i &lt;
+            <span style="color: #bd93f9">10</span>; i++) {<br />
+            &nbsp;&nbsp;<span style="color: #ff79c6">if</span> (i ===
+            <span style="color: #bd93f9">3</span>)
+            <span style="color: #ff79c6">continue</span>;
+            <span style="color: #6272a4">// Skip 3</span><br />
+            &nbsp;&nbsp;<span style="color: #ff79c6">if</span> (i ===
+            <span style="color: #bd93f9">7</span>)
+            <span style="color: #ff79c6">break</span>;
+            <span style="color: #6272a4">// Stop at 7</span><br />
+            &nbsp;&nbsp;<span style="color: #f1fa8c">console</span>.<span
+              style="color: #50fa7b"
+              >log</span
+            >(i);<br />
+            }
+          </div>
+          <p><i class="fas fa-forward"></i> Skip or stop loops as needed</p>
+        </div>
+      </div>
+
+      <div class="demo-section">
+        <h2><i class="fas fa-play-circle"></i> Interactive Loop Playground</h2>
+        <div class="demo-container">
+          <div class="demo-box" onclick="runForLoop()">
+            <span class="emoji-large">🔢</span>
+            <h3>For Loop</h3>
+            <p>Count from 1 to 5</p>
+          </div>
+
+          <div class="demo-box" onclick="runForOfLoop()">
+            <span class="emoji-large">🍎🍌🍒</span>
+            <h3>For...Of</h3>
+            <p>Loop through fruits</p>
+          </div>
+
+          <div class="demo-box" onclick="runForInLoop()">
+            <span class="emoji-large">👤</span>
+            <h3>For...In</h3>
+            <p>Object properties</p>
+          </div>
+
+          <div class="demo-box" onclick="runBreakContinue()">
+            <span class="emoji-large">⏹️</span>
+            <h3>Break/Continue</h3>
+            <p>Control flow</p>
+          </div>
+        </div>
+
+        <div class="demo-output" id="output">
+          <div style="text-align: center; padding: 20px">
+            <i
+              class="fas fa-mouse-pointer"
+              style="font-size: 2rem; margin-bottom: 10px"
+            ></i>
+            <p>👆 Click on any loop type above to see it in action!</p>
+            <p>Each demo will show you the code and the output.</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button onclick="runForLoop()">
+            <i class="fas fa-play"></i> Run For Loop
+          </button>
+          <button onclick="runForOfLoop()">
+            <i class="fas fa-play"></i> Run For...Of
+          </button>
+          <button onclick="runForInLoop()">
+            <i class="fas fa-play"></i> Run For...In
+          </button>
+          <button onclick="runBreakContinue()">
+            <i class="fas fa-play"></i> Break/Continue
+          </button>
+          <button onclick="clearOutput()">
+            <i class="fas fa-broom"></i> Clear Output
+          </button>
+        </div>
+      </div>
+
+      <footer>
+        <p>
+          Made with
+          <i class="fas fa-heart" style="color: var(--accent)"></i> and Yohanes!
+          Keep coding! <i class="fas fa-rocket"></i>
+        </p>
+        <p style="margin-top: 10px; font-size: 0.9rem">
+          Toggle between dark and light mode using the button in the top right
+          corner
+        </p>
+      </footer>
+    </div>
+
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
